@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 260" width="240" height="260" role="img" aria-labelledby="title desc">
+  <title id="title">FEAOR</title>
+  <desc id="desc">Original FEAOR emblem: a glass monogram F with an orbital arc and a four-point star.</desc>
+  <defs>
+    <linearGradient id="plate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#20262d"/>
+      <stop offset="0.55" stop-color="#151a20"/>
+      <stop offset="1" stop-color="#0f1318"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9edf1"/>
+      <stop offset="0.45" stop-color="#9bb8d2"/>
+      <stop offset="1" stop-color="#5b7a9e"/>
+    </linearGradient>
+    <linearGradient id="metalDim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9bb8d2"/>
+      <stop offset="1" stop-color="#46617f"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- plate -->
+  <rect x="12" y="8" width="216" height="216" rx="42" fill="url(#plate)" stroke="#7b9cc0" stroke-opacity="0.38" stroke-width="1.5"/>
+
+  <!-- orbital arc -->
+  <path d="M46 150 A84 84 0 0 1 190 62" fill="none" stroke="#7b9cc0" stroke-opacity="0.5" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 7"/>
+  <path d="M58 166 A72 72 0 0 0 182 74" fill="none" stroke="#9bb8d2" stroke-opacity="0.18" stroke-width="1"/>
+
+  <!-- monogram F: three offset glass ribbons -->
+  <g filter="url(#glow)">
+    <path d="M88 58 L110 52 L108 194 L86 188 Z" fill="url(#metal)"/>
+    <path d="M106 54 L184 48 L181 74 L105 80 Z" fill="url(#metal)"/>
+    <path d="M105 96 L162 90 L159 116 L104 122 Z" fill="url(#metalDim)"/>
+  </g>
+
+  <!-- cut lines that make the ribbons read as glass -->
+  <path d="M95 66 L95 180 M113 66 L113 180" stroke="#0f1318" stroke-opacity="0.35" stroke-width="1"/>
+  <path d="M118 62 L176 57 M117 103 L156 98" stroke="#e9edf1" stroke-opacity="0.22" stroke-width="1"/>
+
+  <!-- four-point star -->
+  <path d="M186 46 L191 60 L205 65 L191 70 L186 84 L181 70 L167 65 L181 60 Z" fill="#e9edf1" opacity="0.92"/>
+  <circle cx="186" cy="65" r="2.4" fill="#7b9cc0"/>
+
+  <!-- wordmark -->
+  <text x="120" y="246" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="7" fill="#e9edf1">FEAOR</text>
+  <text x="120" y="258" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7.5" letter-spacing="4" fill="#7b9cc0">THEMES · MUSIC</text>
+</svg>

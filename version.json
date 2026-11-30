@@ -1,9 +1,9 @@
 {
-  "version": "0.1.1",
-  "file": "FEAOR-Setup-0.1.1.exe",
-  "url": "https://github.com/feaor/feaor.github.io/releases/download/v0.1.1/FEAOR-Setup-0.1.1.exe",
-  "size": 123584871,
+  "version": "0.1.2",
+  "file": "FEAOR-Setup-0.1.2.exe",
+  "url": "https://github.com/feaor/feaor.github.io/releases/download/v0.1.2/FEAOR-Setup-0.1.2.exe",
+  "size": 123584242,
   "sizeLabel": "117.9 MB",
-  "sha256": "469e2309b391f70c626ba50d26723de0f8a8d03b4d8e350b7862e493b1092ef0",
+  "sha256": "55385067d6c586e8b2c7b17450cc49736bd715bb60b2eb93f14538ddb0ac8db4",
   "published": "2026-11-30"
 }
